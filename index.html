@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URL Risk Analyzer</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3132/3132084.png" />
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+      color: #cce0ff;
+    }
+
+    .btn {
+      background-color: #0078ff;
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #005fcc;
+    }
+
+    .loader {
+      border: 4px solid #f3f3f3;
+      border-top: 4px solid #0078ff;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      animation: spin 1s linear infinite;
+      margin-top: 20px;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.9rem;
+      color: #aaccff;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔍 URL Risk Analyzer</h1>
+  <p>Analyzing links for threats... redirecting to main dashboard</p>
+  <a href="url_risk_analyzer_full/" class="btn">Open Project</a>
+  <div class="loader"></div>
+  <footer>Developed by Mohammed yaseen | © 2025</footer>
+
+  <script>
+    // Auto-redirect after 2 seconds
+    setTimeout(() => {
+      window.location.href = "url_risk_analyzer_full/";
+    }, 2000);
+  </script>
+</body>
+</html>

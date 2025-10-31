@@ -1,0 +1,7 @@
+flask
+requests
+tldextract
+python-whois
+certifi
+python-dateutil
+python-dotenv
